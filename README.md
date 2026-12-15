@@ -1,6 +1,6 @@
 # 移动校园模拟 · Mobile Campus Simulation
 
-> EZeroStudio（E零工作室）项目 · 聊城大学东昌学院
+> EZeroStudio（智创无界）项目
 
 ---
 
